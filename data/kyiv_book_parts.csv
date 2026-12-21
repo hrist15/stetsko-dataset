@@ -1,0 +1,11 @@
+﻿source_id,part_number,filename_drive,drive_file_url,ocr_status,editorial_status
+BK01,1,Knyha_chastyna_01.pdf,https://drive.google.com/file/d/1ke7DUvgqQpYtPVSwEiAktnRomYV0cfq0/view?usp=drivesdk,ocr_text_available,bibliographic_record_included
+BK01,2,Knyha_chastyna_02.pdf,https://drive.google.com/file/d/1SefBFxHJ2CKkD6aDrVdqqRE76DfPcBKj/view?usp=drivesdk,ocr_text_available,requires_page_review
+BK01,3,Knyha_chastyna_03.pdf,https://drive.google.com/file/d/18oA_b1d2FxBwJcUBNRHNcmhJNIYlkXDD/view?usp=drivesdk,ocr_text_available,requires_page_review
+BK01,4,Knyha_chastyna_04.pdf,https://drive.google.com/file/d/14GhdLSRpEwxz9KedMFgRC4swCuZuSuar/view?usp=drivesdk,ocr_text_available,requires_page_review
+BK01,5,Knyha_chastyna_05.pdf,https://drive.google.com/file/d/1JnCpTkj4oao_R3eKD2W21JSwzrEk5dge/view?usp=drivesdk,ocr_text_available,requires_page_review
+BK01,6,Knyha_chastyna_06.pdf,https://drive.google.com/file/d/1Jh89mfZq8MzSJhExhaLaUj_E-GJHd2zc/view?usp=drivesdk,ocr_text_available,requires_page_review
+BK01,7,Knyha_chastyna_07.pdf,https://drive.google.com/file/d/1AfKHEa1-BF36XkVB3kX9b8EKLLf4l4ZQ/view?usp=drivesdk,ocr_text_available,one_passage_included
+BK01,8,Knyha_chastyna_08.pdf,https://drive.google.com/file/d/19up8FNx2Cq0sACdQXR3PjId4rqfe_gKK/view?usp=drivesdk,ocr_text_available,requires_page_review
+BK01,9,Knyha_chastyna_09.pdf,https://drive.google.com/file/d/1z7tmEDGRiaRcdbQMlyzupyauehBv4JTt/view?usp=drivesdk,ocr_text_available,requires_page_review
+BK01,10,Knyha_chastyna_10.pdf,https://drive.google.com/file/d/177-KIwezo7bOk3eEPInjjyvG4HStqldM/view?usp=drivesdk,ocr_text_available,requires_page_review
